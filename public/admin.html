@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>NOA · Quản lý đơn</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./admin.js"></script>
+</head>
+<body>
+  <header class="top"><div class="frame top-inner"><a href="./" class="wordmark" aria-label="Về trang đặt món">NOA<span>.</span></a><a href="./">Trang đặt món</a></div></header>
+  <main class="frame" style="padding-block:28px">
+    <h1 style="font-size:2.6rem">Quản lý đơn</h1>
+    <form class="order-card" id="lookup" style="position:static;max-width:470px">
+      <label>Mã quản trị<input id="key" type="password" autocomplete="off" required></label>
+      <label>Ngày đặt<input id="date" type="date" required></label>
+      <button class="primary" style="margin-top:12px" type="submit">Xem đơn</button>
+      <button class="hero-link" style="margin-top:8px" type="button" id="test">Gửi tin nhắn kiểm tra Zalo</button>
+    </form>
+    <p id="result" role="status" style="margin-block:15px"></p>
+    <div id="orders"></div>
+  </main>
+</body>
+</html>

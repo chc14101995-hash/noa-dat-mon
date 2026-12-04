@@ -1,0 +1,11 @@
+{
+  "name": "noa-dat-mon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test scripts/check.mjs"
+  }
+}
