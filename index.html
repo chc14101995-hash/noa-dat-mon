@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#142844">
-  <meta name="description" content="Chọn đồ uống, topping và món ăn của NOA. Nhận món và thanh toán tại quầy.">
-  <title>NOA · Đặt món</title>
+  <meta name="description" content="Bản thử giao diện đặt món NOA, với giỏ món và topping chạy trong trình duyệt.">
+  <title>NOA · Đặt món thử</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
 </head>
@@ -13,15 +13,16 @@
   <header class="top">
     <div class="frame top-inner">
       <a href="./" class="wordmark" aria-label="NOA, trang đặt món">NOA<span>.</span></a>
-      <div class="top-links"><a href="#menu">Thực đơn</a><a href="https://zalo.me/0943481598" target="_blank" rel="noopener noreferrer">Liên hệ Zalo</a></div>
+      <div class="top-links"><a href="#menu">Thực đơn</a><a href="#order">Đơn thử</a></div>
     </div>
   </header>
   <main class="frame">
+    <p class="demo-banner pages-demo">Bản thử giao diện. Thao tác trên trang không gửi đơn cho quán.</p>
     <section class="hero" aria-labelledby="title">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Đặt món tại NOA</p>
+        <p class="eyebrow"><span></span> Bản thử NOA</p>
         <h1 id="title">Ghé NOA,<br><em>chọn món nhé!</em></h1>
-        <p class="hero-note">Đặt trước trên web. Nhận món và thanh toán tại quầy.</p>
+        <p class="hero-note">Chọn món, thêm topping và xem tổng tiền trong bản thử đặt món NOA.</p>
         <a class="hero-link" href="#menu">Xem thực đơn</a>
       </div>
       <div class="featured">
@@ -29,8 +30,8 @@
         <div class="featured-caption"><div><strong>Combo bù muối, bù nước</strong><small>Chanh muối + trà đá khổng lồ</small></div><button id="feature-add" type="button" aria-label="Thêm combo bù muối, bù nước">20.000 ₫ <b>+</b></button></div>
       </div>
     </section>
-    <div class="hours"><span><b>Giờ mở cửa</b> <span>Thứ 2–6 · 09:00–22:00</span><span>Thứ 7–CN · 08:00–21:00</span></span><span id="shop-status" role="status"></span></div>
-    <div class="demo-banner" id="demo-banner" hidden>Bản chạy thử trên máy. Đơn thử chỉ lưu trên máy này.</div>
+    <div class="hours"><span><b>Giờ mở cửa</b> <span>Thứ 2–6 · 09:00–22:00</span><span>Thứ 7–CN · 08:00–21:00</span></span></div>
+
     <div class="layout">
       <section id="menu" aria-labelledby="menu-title">
         <div class="menu-head"><h2 id="menu-title">Thực đơn</h2><a href="./menu-noa.jpg" target="_blank" rel="noopener">Xem menu gốc</a></div>
@@ -39,21 +40,17 @@
         <noscript>Bật JavaScript để chọn và đặt món.</noscript>
       </section>
       <aside class="order-card" id="order" aria-labelledby="order-title">
-        <div class="order-head"><div><p class="eyebrow">Nhận tại quầy</p><h2 id="order-title">Đơn của bạn</h2></div><span id="count" class="count">0 món</span></div>
+        <div class="order-head"><div><p class="eyebrow">Bản thử</p><h2 id="order-title">Đơn của bạn</h2></div><span id="count" class="count">0 món</span></div>
         <div id="cart" class="cart"></div>
         <div class="total"><span>Tạm tính</span><strong id="total">0 ₫</strong></div>
         <form id="checkout" hidden>
-          <label>Tên người nhận<input name="name" required maxlength="60" autocomplete="name" placeholder="Ví dụ: Minh"></label>
-          <label>Số điện thoại <small>(không bắt buộc)</small><input name="phone" type="tel" maxlength="22" autocomplete="tel" placeholder="Để quán liên hệ khi cần"></label>
-          <label>Ghi chú <small>(không bắt buộc)</small><textarea name="note" maxlength="160" rows="2" placeholder="Ví dụ: ít đá"></textarea></label>
-          <p class="muted small">NOA dùng thông tin này để xử lý đơn.</p>
-          <button class="primary" id="submit" type="submit">Gửi đơn đặt món</button>
+          <button class="primary" id="submit" type="submit">Đặt thử</button>
         </form>
         <p id="feedback" aria-live="polite"></p>
       </aside>
     </div>
   </main>
-  <footer class="frame footer"><a href="./" class="wordmark" aria-label="NOA, trang đặt món">NOA<span>.</span></a><span>Nhận món và thanh toán tại quầy</span><a href="https://zalo.me/0943481598" target="_blank" rel="noopener noreferrer">Zalo · 0943 48 1598</a></footer>
+  <footer class="frame footer"><a href="./" class="wordmark" aria-label="NOA, trang đặt món">NOA<span>.</span></a><span>Bản thử giao diện NOA</span></footer>
   <a class="mobile-cart" id="mobile-cart" href="#order" hidden><span>Xem đơn · <span id="mobile-count"></span></span><strong id="mobile-total"></strong></a>
   <dialog id="customize" aria-labelledby="custom-title">
     <form method="dialog" id="custom-form">
