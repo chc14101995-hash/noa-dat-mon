@@ -97,3 +97,7 @@ dialog fieldset span{margin-left:auto}
 .pages-demo{margin:20px 0 0;font-weight:650}
 .pages-demo + .hero{margin-top:12px}
 #checkout{margin-top:12px}
+
+.demo-customer{margin:0 0 10px}
+.demo-customer select{display:block;width:100%;min-height:44px;margin-top:5px;padding:7px 10px;border:1px solid #b7c5d7;border-radius:9px;background:white;color:inherit;font:inherit}
+@media(max-width:450px){.top-links{gap:7px;font-size:.825rem}.top-links a:last-child{padding:.26rem .45rem}}

@@ -13,7 +13,7 @@
   <header class="top">
     <div class="frame top-inner">
       <a href="./" class="wordmark" aria-label="NOA, trang đặt món">NOA<span>.</span></a>
-      <div class="top-links"><a href="#menu">Thực đơn</a><a href="#order">Đơn thử</a></div>
+      <div class="top-links"><a href="#menu">Thực đơn</a><a href="#order">Đơn thử</a><a href="./admin.html">Quản trị viên</a></div>
     </div>
   </header>
   <main class="frame">
@@ -44,6 +44,9 @@
         <div id="cart" class="cart"></div>
         <div class="total"><span>Tạm tính</span><strong id="total">0 ₫</strong></div>
         <form id="checkout" hidden>
+          <label class="demo-customer">Tên người đặt (mẫu)
+            <select name="customer" id="demo-customer"></select>
+          </label>
           <button class="primary" id="submit" type="submit">Đặt thử</button>
         </form>
         <p id="feedback" aria-live="polite"></p>

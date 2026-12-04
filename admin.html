@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>NOA · Quản trị viên bản thử</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./admin.css">
+  <script type="module" src="./demo-admin.js"></script>
+</head>
+<body>
+  <header class="top"><div class="frame top-inner">
+    <a href="./" class="wordmark" aria-label="NOA, trang đặt món">NOA<span>.</span></a>
+    <a href="./">Về trang đặt món</a>
+  </div></header>
+  <main class="frame admin-main">
+    <p class="eyebrow">Bản thử NOA</p>
+    <h1>Quản trị viên</h1>
+    <p class="muted">Trang này chỉ hiển thị đơn thử được lưu trên trình duyệt này.</p>
+    <form id="demo-login" class="order-card login-card" autocomplete="off">
+      <h2>Đăng nhập</h2>
+      <label>Tài khoản<input name="username" spellcheck="false" autocapitalize="none" required></label>
+      <label>Mật khẩu<input name="password" type="password" required></label>
+      <p class="login-error" id="login-error" role="alert"></p>
+      <button type="submit" class="primary">Đăng nhập</button>
+    </form>
+    <section id="dashboard" hidden aria-labelledby="report-title">
+      <div class="report-top">
+        <h2 id="report-title" tabindex="-1">Tổng hợp đơn thử</h2>
+        <button type="button" id="logout" class="secondary">Đăng xuất</button>
+      </div>
+      <label class="date-label">Ngày đặt<input type="date" id="report-date"></label>
+      <div class="metrics" aria-live="polite">
+        <div><span>Số đơn</span><strong id="order-count">0</strong></div>
+        <div><span>Số món</span><strong id="item-count">0</strong></div>
+        <div><span>Tổng tiền</span><strong id="order-total">0 ₫</strong></div>
+      </div>
+      <p id="empty-report" role="status" hidden></p>
+      <div id="report-tables" class="report-tables" hidden>
+        <div class="report-panel">
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Danh sách đơn thử">
+            <table><caption>Danh sách đơn</caption>
+              <thead><tr><th scope="col">Mã đơn / Giờ</th><th scope="col">Người đặt</th><th scope="col">Món và topping</th><th scope="col">Số món</th><th scope="col">Tổng tiền</th></tr></thead>
+              <tbody id="order-rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="report-panel">
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Số lượng theo món">
+            <table><caption>Số lượng theo món</caption>
+              <thead><tr><th scope="col">Món</th><th scope="col">Số lượng</th></tr></thead>
+              <tbody id="item-rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

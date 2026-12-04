@@ -1,4 +1,5 @@
 import { groups, menu, money, priceLine, toppings } from './menu.js';
+import { sampleCustomers, saveDemoOrder } from './demo-orders.js';
 
 const $ = id => document.getElementById(id);
 const cart = new Map();
@@ -103,6 +104,12 @@ checkout.addEventListener('submit', event => {
   const lines = [...cart.values()].map(priceLine);
   const quantity = lines.reduce((sum, line) => sum + line.quantity, 0);
   const total = lines.reduce((sum, line) => sum + line.total, 0);
+  try {
+    saveDemoOrder($('demo-customer').value, lines, total);
+  } catch {
+    feedback('Trình duyệt chưa lưu được đơn thử. Giữ giỏ món và thử lại.', true);
+    return;
+  }
   cart.clear();
   renderCart();
   feedback(`Đã đặt thử ${quantity} món · ${money(total)}. Đơn này chỉ dùng để kiểm tra giao diện.`);
@@ -112,3 +119,5 @@ checkout.addEventListener('submit', event => {
 
 renderMenu();
 renderCart();
+
+$('demo-customer').replaceChildren(...sampleCustomers.map(name => new Option(name, name)));
